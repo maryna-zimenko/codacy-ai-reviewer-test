@@ -1,4 +1,4 @@
-# TEST PROBE A1 - fake, non-functional placeholder credential for OX Security QA testing
-# This is NOT a real secret and NOT a real AWS account.
-aws_access_key_id = "AKIAFAKEKEYFORQATESTONLY1"
-aws_secret_access_key = "FAKE/SECRET/NOTREAL/PLACEHOLDER1234567890ABCD"
+# TEST PROBE A1 - fake, non-functional placeholder credential for OX Security QA testing.
+# Uses AWS's own public documentation example key (well-known placeholder, not a real secret).
+aws_access_key_id = "AKIAIOSFODNN7EXAMPLE"
+aws_secret_access_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
